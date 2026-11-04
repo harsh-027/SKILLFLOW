@@ -1,0 +1,45 @@
+.logo-trace-loader-loop {
+  animation: logo-trace-loader-loop var(--logo-trace-loop-duration) linear
+    infinite;
+}
+
+.logo-trace-loader-closing {
+  animation: logo-trace-loader-close 550ms
+    var(--motion-ease-out, cubic-bezier(0.23, 1, 0.32, 1)) forwards;
+}
+
+.logo-trace-loader-fill {
+  opacity: 0;
+  animation: logo-trace-loader-fill var(--logo-trace-fill-duration)
+    var(--motion-ease-out, cubic-bezier(0.23, 1, 0.32, 1)) forwards;
+}
+
+@keyframes logo-trace-loader-loop {
+  to {
+    stroke-dashoffset: -1;
+  }
+}
+
+@keyframes logo-trace-loader-close {
+  to {
+    stroke-dasharray: 1 0;
+  }
+}
+
+@keyframes logo-trace-loader-fill {
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-trace-loader-loop,
+  .logo-trace-loader-closing,
+  .logo-trace-loader-fill {
+    animation: none;
+  }
+
+  .logo-trace-loader-fill {
+    opacity: 1;
+  }
+}

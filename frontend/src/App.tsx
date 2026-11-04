@@ -33,7 +33,7 @@ const AdminAnalyticsPage = lazy(() => import("@/pages/admin/AdminAnalyticsPage")
 const AdminSettingsPage = lazy(() => import("@/pages/admin/AdminSettingsPage"));
 
 function RouteFallback() {
-  return <div className="page"><div className="card"><LoadingIndicator /></div></div>;
+  return <div className="loading-screen"><LoadingIndicator /></div>;
 }
 
 function ProtectedRoute({ children }: { children: ReactNode }) {
@@ -41,7 +41,7 @@ function ProtectedRoute({ children }: { children: ReactNode }) {
   const location = useLocation();
 
   if (bootstrapping) {
-    return <div className="page"><div className="card"><LoadingIndicator /></div></div>;
+    return <div className="loading-screen"><LoadingIndicator /></div>;
   }
 
   if (!currentUser) {
@@ -56,7 +56,7 @@ function AdminRoute({ children }: { children: ReactNode }) {
   const location = useLocation();
 
   if (bootstrapping) {
-    return <div className="page"><div className="card"><LoadingIndicator /></div></div>;
+    return <div className="loading-screen"><LoadingIndicator /></div>;
   }
 
   if (!currentUser) {

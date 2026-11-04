@@ -72,7 +72,7 @@ export default function LoginForm({ onSuccess, onRegister, titleId }) {
         <div className="auth-field-group">
           <label className="auth-label" htmlFor="login-otp">Admin OTP <span style={{ color: "var(--text-muted)" }}>(only if MFA is enabled)</span></label>
           <div className="relative">
-            <input id="login-otp" className={`input-dark ${errors.otp ? "input-error" : ""}`} name="otp" type="text" inputMode="numeric" maxLength={6} value={form.otp} onChange={handleChange} placeholder="123456" aria-invalid={Boolean(errors.otp)} aria-describedby={errors.otp ? "login-otp-error" : undefined} />
+            <input id="login-otp" className={`input-dark ${errors.otp ? "input-error" : ""}`} name="otp" type="text" inputMode="numeric" maxLength={6} value={form.otp} onChange={handleChange} placeholder="XXXXXX" aria-invalid={Boolean(errors.otp)} aria-describedby={errors.otp ? "login-otp-error" : undefined} />
             <ShieldCheck size={16} style={{ position: "absolute", right: 16, top: "50%", transform: "translateY(-50%)", opacity: 0.55 }} />
           </div>
           {errors.otp ? <p className="auth-error-text" id="login-otp-error">{errors.otp}</p> : null}
