@@ -404,10 +404,13 @@ input::placeholder, textarea::placeholder { color: #777; }
 .landing-eyebrow { margin: 0 0 16px; color: var(--color-signal-red); font-size: 12px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
 .landing-hero h1, .landing-section-heading h2, .landing-stats-copy h2 { margin: 0; font-size: clamp(2.7rem, 7vw, 6.5rem); line-height: .98; letter-spacing: -.065em; }
 .landing-hero h1 span { color: var(--color-text-secondary); }
+.landing-hero-flap { display: inline-flex; margin-top: .08em; font-size: 1em !important; }
 .landing-hero-lede { max-width: 560px; margin: 28px 0; color: var(--color-text-secondary); font-size: clamp(1rem, 1.5vw, 1.2rem); line-height: 1.6; }
 .landing-hero-note { display: flex; align-items: center; gap: 8px; margin-top: 20px; color: var(--color-text-secondary); font-size: 13px; }
 .landing-hero-note svg { color: var(--color-success); }
 .landing-hero-panel { min-height: 420px; display: flex; flex-direction: column; justify-content: space-between; padding: 24px; background: var(--color-text); color: #fff; border-radius: 20px; }
+.landing-hero-illustration-panel { padding: 0; overflow: hidden; aspect-ratio: 1; background: transparent; }
+.landing-hero-illustration { display: block; width: 100%; height: 100%; object-fit: cover; }
 .landing-hero-panel-top, .landing-hero-panel-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 13px; }
 .landing-live-dot { display: inline-flex; align-items: center; gap: 6px; color: #d7f4df; }
 .landing-live-dot::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #5bc47d; }

@@ -9,6 +9,7 @@ import { FeatureSection } from "@/components/feature-section";
 import { FaqsSection } from "../../components/faqs-page";
 import LoginModal from "@/components/auth/LoginModal";
 import RegisterModal from "@/components/auth/RegisterModal";
+import SplitFlapText from "@/components/kokonutui/split-flap-text";
 
 const defaultStats = [
   { label: "Builders", value: "0" },
@@ -72,23 +73,14 @@ function LandingPage() {
         <section className="landing-hero" aria-labelledby="landing-title">
           <div className="landing-container landing-hero-grid">
             <div className="landing-hero-copy">
-              <h1 id="landing-title">Build skills.<br /><span>Share momentum.</span></h1>
+              <h1 id="landing-title">Build skills.<br /><SplitFlapText className="landing-hero-flap" words={["SHARE", "LEARN", "GROW"]} length={5} interval={5000} /></h1>
               <p className="landing-hero-lede">SkillFlow connects people who want to learn with people ready to share what they know. Keep every exchange practical, focused, and moving forward.</p>
               <div className="landing-hero-actions">{user ? <Link to={primaryPath} className="landing-button landing-button-accent">{primaryLabel}<ArrowRight size={16} aria-hidden="true" /></Link> : <button type="button" className="landing-button landing-button-accent" onClick={() => setIsRegisterOpen(true)}>{primaryLabel}<ArrowRight size={16} aria-hidden="true" /></button>}<a href="#how-it-works" className="landing-button landing-button-light">See how it works</a></div>
               
             </div>
-            <div className="landing-hero-panel" aria-label="SkillFlow community snapshot">
-              <div className="landing-hero-panel-top"><span>SkillFlow community</span><span className="landing-live-dot">Live</span></div>
-              <div className="landing-hero-panel-word">FLOW</div>
-              <div className="landing-hero-panel-footer"><span>Learn from people around you.</span><MoveUpRight size={18} aria-hidden="true" /></div>
+            <div className="landing-hero-panel landing-hero-illustration-panel">
+              <img src="/ai-illustration.svg" alt="Artificial intelligence illustration" className="landing-hero-illustration" />
             </div>
-          </div>
-        </section>
-
-        <section className="landing-stat-strip" aria-label="SkillFlow community numbers">
-          <div className="landing-container landing-stat-strip-inner">
-            {landingStats.map((item) => <div key={item.label} className="landing-stat"><strong>{item.value}</strong><span>{item.label}</span></div>)}
-            <p>Growing through shared knowledge, one exchange at a time.</p>
           </div>
         </section>
 
