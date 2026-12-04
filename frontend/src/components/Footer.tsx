@@ -4,12 +4,36 @@ import { Link, useLocation, useNavigate } from "react-router-dom";
 
 import API from "@/api/axios";
 import { useApp } from "@/context/AppContext";
+import SkillFlowMark from "@/components/landing/SkillFlowMark";
 
-const footerLinks = [
-  { label: "Dashboard", to: "/home" },
-  { label: "Study Planner", to: "/study-planner" },
-  { label: "Privacy", to: "/privacy" },
-  { label: "Terms", to: "/terms" },
+type FooterLinkItem = {
+  label: string;
+  to: string;
+  anchor?: boolean;
+  requiresAuth?: boolean;
+};
+
+const footerGroups: { title: string; links: FooterLinkItem[] }[] = [
+  {
+    title: "About SkillFlow",
+    links: [
+      { label: "About SkillFlow", to: "#top", anchor: true },
+      { label: "Community", to: "/community", requiresAuth: true },
+      { label: "Discussions", to: "/community", requiresAuth: true },
+      { label: "Reviews", to: "/users", requiresAuth: true },
+      { label: "Questions", to: "#faqs", anchor: true },
+    ],
+  },
+  {
+    title: "Product links",
+    links: [
+      { label: "Explore skills", to: "#explore-skills", anchor: true },
+      { label: "Skill exchange", to: "/requests", requiresAuth: true },
+      { label: "Study Planner", to: "/study-planner", requiresAuth: true },
+      { label: "AI", to: "/ai", requiresAuth: true },
+      { label: "Dashboard", to: "/home", requiresAuth: true },
+    ],
+  },
 ];
 
 function LandingFooter({ onOpenLogin }: { onOpenLogin?: () => void }) {
@@ -60,33 +84,67 @@ function LandingFooter({ onOpenLogin }: { onOpenLogin?: () => void }) {
 
   return (
     <footer id="landing-footer" className="resend-footer">
-      <div className="landing-review-float" aria-label="Report an issue">
-        <span>Report issue</span>
-        <button type="button" onClick={openIssueModal}>
-          Report
-        </button>
-      </div>
-
       <div className="resend-footer-shell">
-        <div className="resend-footer-top">
-          <Link to="/" className="resend-footer-logo">SkillFlow</Link>
+        <div className="landing-footer-top">
+          <div className="landing-footer-brand-block">
+            <Link to="/" className="resend-footer-logo">
+              <SkillFlowMark className="landing-brand-mark" />
+              <span>SkillFlow</span>
+            </Link>
+            <h2>Share what you know.<br />Learn something new.</h2>
+          </div>
+
+          <nav className="landing-footer-groups" aria-label="Footer navigation">
+            {footerGroups.map((group) => (
+              <div className="landing-footer-group" key={group.title}>
+                <h3>{group.title}</h3>
+                <div>
+                  {group.links.map((link) => {
+                    if (link.requiresAuth && !currentUser && onOpenLogin) {
+                      return (
+                        <button
+                          key={link.label}
+                          type="button"
+                          className="landing-footer-link"
+                          onClick={onOpenLogin}
+                        >
+                          <span aria-hidden="true">→</span>
+                          {link.label}
+                        </button>
+                      );
+                    }
+
+                    const content = <><span aria-hidden="true">→</span>{link.label}</>;
+                    return link.anchor ? (
+                      <a className="landing-footer-link" href={link.to} key={link.label}>
+                        {content}
+                      </a>
+                    ) : (
+                      <Link className="landing-footer-link" to={link.to} key={link.label}>
+                        {content}
+                      </Link>
+                    );
+                  })}
+                </div>
+              </div>
+            ))}
+          </nav>
         </div>
 
-        <div className="resend-footer-links">
-          {footerLinks.map((link) => {
-            const requiresAuth = ["/home", "/study-planner"].includes(link.to);
-            if (!currentUser && requiresAuth && onOpenLogin) {
-              return <button key={link.label} type="button" className="landing-footer-link" onClick={onOpenLogin}>{link.label}</button>;
-            }
-            return <Link key={link.label} to={link.to}>{link.label}</Link>;
-          })}
-        </div>
+        <div className="landing-footer-spacer" aria-hidden="true" />
 
         <div className="resend-footer-meta">
           <span>© 2026 SkillFlow</span>
-          <a href="https://portfolio-sage-nine-3nthvpharo.vercel.app/" target="_blank" rel="noreferrer" className="resend-footer-built">
-            Built by Harshit
-          </a>
+          <div className="landing-footer-meta-links">
+            <div className="landing-review-float" aria-label="Report an issue">
+              <button type="button" onClick={openIssueModal}>Report an issue</button>
+            </div>
+            <Link to="/privacy">Privacy Policy</Link>
+            <Link to="/terms">Terms of Service</Link>
+            <a href="https://portfolio-sage-nine-3nthvpharo.vercel.app/" target="_blank" rel="noreferrer" className="resend-footer-built">
+              Built by Harshit
+            </a>
+          </div>
         </div>
       </div>
 

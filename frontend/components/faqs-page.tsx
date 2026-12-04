@@ -39,8 +39,9 @@ export function FaqsSection() {
 							<Button
 								key={cat.id}
 								className={activeCategory === cat.id ? "faq-category-active" : ""}
+								aria-pressed={activeCategory === cat.id}
 								onClick={() => setActiveCategory(cat.id)}
-								variant={activeCategory === cat.id ? "outline" : "ghost"}
+								variant="ghost"
 							>
 								{cat.icon}
 								{cat.label}
