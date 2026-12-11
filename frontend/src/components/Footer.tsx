@@ -141,7 +141,7 @@ function LandingFooter({ onOpenLogin }: { onOpenLogin?: () => void }) {
             </div>
             <Link to="/privacy">Privacy Policy</Link>
             <Link to="/terms">Terms of Service</Link>
-            <a href="https://portfolio-sage-nine-3nthvpharo.vercel.app/" target="_blank" rel="noreferrer" className="resend-footer-built">
+            <a href="https://harshit-srivastava.pages.dev/" target="_blank" rel="noreferrer" className="resend-footer-built">
               Built by Harshit
             </a>
           </div>
