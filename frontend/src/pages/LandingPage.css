@@ -164,6 +164,27 @@
   white-space: nowrap;
 }
 
+.landing-github-link {
+  display: grid;
+  place-items: center;
+  flex: 0 0 36px;
+  width: 36px;
+  min-width: 36px;
+  height: 36px;
+  min-height: 36px;
+  box-sizing: border-box;
+  border: 1px solid var(--landing-border);
+  border-radius: 50%;
+  color: var(--landing-ink);
+  background: var(--landing-surface);
+  transition: color 160ms ease, background-color 160ms ease;
+}
+
+.landing-github-link:hover {
+  color: var(--landing-blue);
+  background: var(--landing-surface);
+}
+
 .landing-nav-join {
   min-width: 108px;
   min-height: 40px;

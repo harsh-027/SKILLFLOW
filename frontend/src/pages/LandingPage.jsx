@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 import {
   ArrowRight,
   Check,
+  Github,
   LayoutGrid,
   Menu,
   Sparkles,
@@ -134,6 +135,16 @@ function LandingPage() {
           </nav>
 
           <div className="landing-navigation-actions">
+            <a
+              href="https://github.com/harsh-027/SKILLFLOW"
+              target="_blank"
+              rel="noreferrer"
+              className="landing-github-link"
+              aria-label="SkillFlow on GitHub"
+              title="SkillFlow on GitHub"
+            >
+              <Github size={20} />
+            </a>
             {user ? (
               <>
                 <Link to="/home" className="landing-nav-text">Workspace</Link>

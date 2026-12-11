@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState, type ComponentType } from "react";
 import {
   Compass,
   CalendarCheck2,
+  Github,
   LayoutDashboard,
   LogIn,
   LogOut,
@@ -74,6 +75,7 @@ export default function SiteNavbar() {
             })}
           </nav>
           <div className="topbar-profile-actions">
+            <a href="https://github.com/harsh-027/SKILLFLOW" target="_blank" rel="noreferrer" className="btn-ghost topbar-theme-toggle" aria-label="SkillFlow on GitHub" title="SkillFlow on GitHub"><Github size={16} /></a>
             <button type="button" onClick={toggleTheme} className="btn-ghost topbar-theme-toggle" aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"} title={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}>
               {theme === "dark" ? <Sun size={16} /> : <Moon size={16} />}
             </button>
@@ -95,6 +97,7 @@ export default function SiteNavbar() {
       </Link>
 
       <div className="landing-navbar-actions">
+        <a href="https://github.com/harsh-027/SKILLFLOW" target="_blank" rel="noreferrer" className="btn-ghost" aria-label="SkillFlow on GitHub" title="SkillFlow on GitHub"><Github size={18} /></a>
         {!isAuthPage && links.length > 0 ? (
           <div className="landing-nav-links hidden md:flex">
             {links.map((link) => {
