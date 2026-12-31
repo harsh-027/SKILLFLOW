@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ToastContainer from "@/components/ToastContainer";
 import LoadingIndicator from "@/components/LoadingIndicator";
+import SeoManager from "@/components/SeoManager";
 
 import { useApp } from "@/context/AppContext";
 import { isDashboardShellPath } from "@/lib/navigation";
@@ -74,9 +75,11 @@ function AnimatedRoutes() {
   const location = useLocation();
 
   return (
-    <div key={location.pathname} className="route-enter">
-      <Suspense fallback={<RouteFallback />}>
-        <Routes location={location}>
+    <>
+      <SeoManager />
+      <div key={location.pathname} className="route-enter">
+        <Suspense fallback={<RouteFallback />}>
+          <Routes location={location}>
           <Route path="/" element={<LandingPage />} />
           <Route
             path="/home"
@@ -179,9 +182,10 @@ function AnimatedRoutes() {
           </Route>
 
           <Route path="*" element={<NotFoundPage />} />
-        </Routes>
-      </Suspense>
-    </div>
+          </Routes>
+        </Suspense>
+      </div>
+    </>
   );
 }
 
