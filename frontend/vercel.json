@@ -45,6 +45,10 @@
       "destination": "/app-shell.html"
     },
     {
+      "source": "/feed",
+      "destination": "/app-shell.html"
+    },
+    {
       "source": "/users",
       "destination": "/app-shell.html"
     },

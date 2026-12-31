@@ -55,7 +55,7 @@ const productNavigation = [
   "Explore learners",
   "My profile",
   "Skill exchanges",
-  "Community",
+  "FEED",
   "Messages",
   "Requests",
   "Reviews",
@@ -130,7 +130,7 @@ function LandingPage() {
           >
             <a href="#features" onClick={closeMobileMenu}>Features</a>
             <a href="#explore-skills" onClick={closeMobileMenu}>Explore</a>
-            <a href="#community" onClick={closeMobileMenu}>Community</a>
+            <a href="#community" onClick={closeMobileMenu}>FEED</a>
             <a href="#how-it-works" onClick={closeMobileMenu}>How it works</a>
           </nav>
 
@@ -291,7 +291,7 @@ function LandingPage() {
                       <h4>From the community</h4>
                       <strong>What helped you learn your first skill?</strong>
                       <p>Share your experience and join the discussion.</p>
-                      <Link to="/community">Join the conversation</Link>
+                      <Link to="/feed">Join the conversation</Link>
                     </article>
                   </div>
                 </div>
@@ -499,7 +499,7 @@ function LandingPage() {
               <p>Grow through knowledge exchange.</p>
               <strong className="landing-step-number">03</strong>
               <span className="landing-step-caption">Your next step</span>
-              <Link to="/community" className="landing-step-action">Join the community</Link>
+              <Link to="/feed" className="landing-step-action">Open FEED</Link>
               <ul>
                 <li><Check size={14} />Manage requests and exchanges</li>
                 <li><Check size={14} />Share posts and learning ideas</li>

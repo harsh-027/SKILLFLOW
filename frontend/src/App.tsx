@@ -17,6 +17,7 @@ const ForgotPasswordPage = lazy(() => import("@/pages/ForgotPasswordPage"));
 const ResetPasswordPage = lazy(() => import("@/pages/ResetPasswordPage"));
 const PrivacyPolicyPage = lazy(() => import("@/pages/PrivacyPolicyPage"));
 const TermsPage = lazy(() => import("@/pages/TermsPage"));
+const CommunityPage = lazy(() => import("@/pages/CommunityPage"));
 const DashboardPage = lazy(() => import("@/pages/DashboardPage"));
 const StudyPlannerPage = lazy(() => import("@/pages/StudyPlannerPage"));
 const UsersPage = lazy(() => import("@/pages/UsersPage"));
@@ -113,7 +114,15 @@ function AnimatedRoutes() {
           />
           <Route
             path="/community"
-            element={<Navigate to="/dashboard" replace />}
+            element={<Navigate to="/feed" replace />}
+          />
+          <Route
+            path="/feed"
+            element={
+              <ProtectedRoute>
+                <CommunityPage />
+              </ProtectedRoute>
+            }
           />
           <Route
             path="/users"

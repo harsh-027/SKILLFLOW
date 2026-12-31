@@ -4,6 +4,7 @@ const DASHBOARD_ROUTES = [
   "/ai",
   "/study-planner",
   "/community",
+  "/feed",
   "/users",
   "/requests",
   "/create-post",

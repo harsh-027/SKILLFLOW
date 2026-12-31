@@ -18,8 +18,8 @@ const footerGroups: { title: string; links: FooterLinkItem[] }[] = [
     title: "About SkillFlow",
     links: [
       { label: "About SkillFlow", to: "#top", anchor: true },
-      { label: "Community", to: "/community", requiresAuth: true },
-      { label: "Discussions", to: "/community", requiresAuth: true },
+      { label: "FEED", to: "/feed", requiresAuth: true },
+      { label: "Discussions", to: "/feed", requiresAuth: true },
       { label: "Reviews", to: "/users", requiresAuth: true },
       { label: "Questions", to: "#faqs", anchor: true },
     ],

@@ -69,7 +69,7 @@ export default function CommunityPage() {
     } catch {
       setPosts([]);
       setPagination(defaultPaginationMeta);
-      addToast("Unable to load the community feed.", "error");
+      addToast("Unable to load the FEED.", "error");
     } finally {
       if (showSkeleton) {
         setLoadingPosts(false);
@@ -190,7 +190,7 @@ export default function CommunityPage() {
       } ${selectedImage ? "has-floating-composer-media" : ""}`}
     >
       <header className="community-feed-header">
-        <h1 className="section-title">Community Feed</h1>
+        <h1 className="section-title">FEED</h1>
         <p className="section-sub">Updates, ideas, and progress.</p>
       </header>
       <div className="community-feed-shell">

@@ -6,6 +6,7 @@ import {
   LayoutDashboard,
   LogIn,
   LogOut,
+  MessageCircle,
   Menu,
   Moon,
   PlusSquare,
@@ -29,6 +30,7 @@ type NavItem = {
 
 const sharedLinks: NavItem[] = [
   { to: "/users", label: "Browse Users", icon: Users },
+  { to: "/feed", label: "FEED", icon: MessageCircle },
 ];
 
 const privateLinks: NavItem[] = [
@@ -83,6 +85,14 @@ export default function SiteNavbar() {
             <button type="button" onClick={() => setOpen((prev) => !prev)} className="btn-ghost topbar-menu" aria-label="Toggle navigation"><Menu size={18} /></button>
           </div>
         </div>
+        {open ? (
+          <nav className="topbar-mobile-nav" aria-label="Mobile navigation">
+            {[...privateLinks, ...sharedLinks].map((link) => {
+              const Icon = link.icon;
+              return <NavLink key={link.to} to={link.to} className={({ isActive }) => cn("topbar-nav-link", isActive && "active")}><Icon size={17} /><span>{link.label}</span></NavLink>;
+            })}
+          </nav>
+        ) : null}
       </header>
     );
   }
