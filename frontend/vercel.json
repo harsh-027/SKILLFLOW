@@ -6,95 +6,95 @@
     },
     {
       "source": "/home",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/register",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/login",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/forgot-password",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/reset-password/:token",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/privacy",
-      "destination": "/index.html"
+      "destination": "/privacy/index.html"
     },
     {
       "source": "/terms",
-      "destination": "/index.html"
+      "destination": "/terms/index.html"
     },
     {
       "source": "/ai",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/study-planner",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/community",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/users",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/profile/:id",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/dashboard",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/requests",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/create-post",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/messages/:userId",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/admin",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/admin/dashboard",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/admin/users",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/admin/skills",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/admin/reports",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/admin/analytics",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     },
     {
       "source": "/admin/settings",
-      "destination": "/index.html"
+      "destination": "/app-shell.html"
     }
   ]
 }

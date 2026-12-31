@@ -1,21 +1,7 @@
 User-agent: *
 Allow: /
 
+# Protected and authentication routes remain crawlable so their noindex directives can be read.
 Disallow: /api/
-Disallow: /home
-Disallow: /dashboard
-Disallow: /admin/
-Disallow: /login
-Disallow: /register
-Disallow: /forgot-password
-Disallow: /reset-password/
-Disallow: /profile/
-Disallow: /messages/
-Disallow: /ai
-Disallow: /study-planner
-Disallow: /users
-Disallow: /requests
-Disallow: /create-post
-Disallow: /community
 
 Sitemap: https://skillflow-lime.vercel.app/sitemap.xml
