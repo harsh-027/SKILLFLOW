@@ -136,7 +136,7 @@ function LandingPage() {
 
           <div className="landing-navigation-actions">
             <a
-              href="https://github.com/harsh-027/SKILLFLOW"
+              href="https://github.com/harsh-027/HUNGRLRN"
               target="_blank"
               rel="noreferrer"
               className="landing-github-link"

@@ -87,7 +87,7 @@ const pages = [
           name: "Hungrlrn",
           url: "https://hungrlrn.vercel.app/",
           logo: "https://hungrlrn.vercel.app/logo.svg",
-          sameAs: ["https://github.com/harsh-027/SKILLFLOW"],
+          sameAs: ["https://github.com/harsh-027/HUNGRLRN"],
         },
         {
           "@type": "WebSite",
