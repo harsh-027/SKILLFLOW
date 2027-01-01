@@ -14,7 +14,7 @@ const pages = [
       "Hungrlrn helps people exchange skills, connect with learning partners, and build AI-powered study plans together.",
     openGraphDescription:
       "Exchange skills, find learning partners, and build AI-powered study plans with Hungrlrn.",
-    canonical: "https://skillflow-lime.vercel.app/",
+    canonical: "https://hungrlrn.vercel.app/",
     content: `
       <main>
         <h1>Learn. Share. Grow. with each other.</h1>
@@ -83,29 +83,29 @@ const pages = [
       "@graph": [
         {
           "@type": "Organization",
-          "@id": "https://skillflow-lime.vercel.app/#organization",
+          "@id": "https://hungrlrn.vercel.app/#organization",
           name: "Hungrlrn",
-          url: "https://skillflow-lime.vercel.app/",
-          logo: "https://skillflow-lime.vercel.app/logo.svg",
+          url: "https://hungrlrn.vercel.app/",
+          logo: "https://hungrlrn.vercel.app/logo.svg",
           sameAs: ["https://github.com/harsh-027/SKILLFLOW"],
         },
         {
           "@type": "WebSite",
-          "@id": "https://skillflow-lime.vercel.app/#website",
+          "@id": "https://hungrlrn.vercel.app/#website",
           name: "Hungrlrn",
-          url: "https://skillflow-lime.vercel.app/",
-          publisher: { "@id": "https://skillflow-lime.vercel.app/#organization" },
+          url: "https://hungrlrn.vercel.app/",
+          publisher: { "@id": "https://hungrlrn.vercel.app/#organization" },
         },
         {
           "@type": "SoftwareApplication",
-          "@id": "https://skillflow-lime.vercel.app/#software",
+          "@id": "https://hungrlrn.vercel.app/#software",
           name: "Hungrlrn",
-          url: "https://skillflow-lime.vercel.app/",
+          url: "https://hungrlrn.vercel.app/",
           description:
             "A web platform for peer-to-peer skill exchange, learning partners, community discussions, and AI-powered study planning.",
           applicationCategory: "EducationalApplication",
           operatingSystem: "Web",
-          publisher: { "@id": "https://skillflow-lime.vercel.app/#organization" },
+          publisher: { "@id": "https://hungrlrn.vercel.app/#organization" },
         },
       ],
     },
@@ -117,7 +117,7 @@ const pages = [
       "Read the Hungrlrn Privacy Policy to learn what information the platform uses and how it supports accounts, content, messaging, and AI features.",
     openGraphDescription:
       "Learn how Hungrlrn uses information to support accounts, content, messaging, and AI features.",
-    canonical: "https://skillflow-lime.vercel.app/privacy",
+    canonical: "https://hungrlrn.vercel.app/privacy",
     content: `
       <main>
         <h1>Privacy Policy</h1>
@@ -132,7 +132,7 @@ const pages = [
       "Review the Hungrlrn Terms & Conditions for account use, user content, community conduct, AI features, and project updates.",
     openGraphDescription:
       "Review the rules for accounts, content, community conduct, AI features, and project updates on Hungrlrn.",
-    canonical: "https://skillflow-lime.vercel.app/terms",
+    canonical: "https://hungrlrn.vercel.app/terms",
     content: `
       <main>
         <h1>Terms &amp; Conditions</h1>
@@ -206,12 +206,12 @@ function buildPage(baseHtml, page) {
   html = setMeta(html, "property", "og:url", page.canonical);
   html = setMeta(html, "property", "og:title", page.title);
   html = setMeta(html, "property", "og:description", page.openGraphDescription);
-  html = setMeta(html, "property", "og:image", "https://skillflow-lime.vercel.app/og-image.svg");
+  html = setMeta(html, "property", "og:image", "https://hungrlrn.vercel.app/og-image.svg");
   html = setMeta(html, "property", "og:image:alt", "Hungrlrn smart skill exchange platform");
   html = setMeta(html, "name", "twitter:card", "summary_large_image");
   html = setMeta(html, "name", "twitter:title", page.title);
   html = setMeta(html, "name", "twitter:description", page.openGraphDescription);
-  html = setMeta(html, "name", "twitter:image", "https://skillflow-lime.vercel.app/og-image.svg");
+  html = setMeta(html, "name", "twitter:image", "https://hungrlrn.vercel.app/og-image.svg");
   html = setCanonical(html, page.canonical);
   if (page.jsonLd) {
     html = setJsonLd(html, page.jsonLd);

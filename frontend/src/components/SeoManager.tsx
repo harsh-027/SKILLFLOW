@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-export const SEO_ORIGIN = "https://skillflow-lime.vercel.app";
+export const SEO_ORIGIN = "https://hungrlrn.vercel.app";
 export const SEO_IMAGE = `${SEO_ORIGIN}/og-image.svg`;
 
 type SeoMetadata = {

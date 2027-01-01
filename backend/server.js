@@ -16,16 +16,17 @@ if (!process.env.JWT_ACCESS_SECRET) {
 connectDB();
 
 const app = express();
-const clientUrl =
-  process.env.CLIENT_URL ||
-  process.env.CLIENT_ORIGIN ||
-  "https://skillflow-lime.vercel.app";
+const configuredOrigins = [process.env.CLIENT_URL, process.env.CLIENT_ORIGIN]
+  .filter(Boolean)
+  .flatMap((value) => value.split(",").map((origin) => origin.trim()))
+  .filter(Boolean);
 const allowedOrigins = [
-  clientUrl,
+  ...configuredOrigins,
+  "https://hungrlrn.vercel.app",
   "https://skillflow-lime.vercel.app",
   "http://localhost:5173",
   "http://localhost:5174",
-].filter(Boolean);
+];
 const corsOptions = {
   origin(origin, callback) {
     if (!origin || allowedOrigins.includes(origin)) {

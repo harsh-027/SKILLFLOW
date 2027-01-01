@@ -4,4 +4,4 @@ Allow: /
 # Protected and authentication routes remain crawlable so their noindex directives can be read.
 Disallow: /api/
 
-Sitemap: https://skillflow-lime.vercel.app/sitemap.xml
+Sitemap: https://hungrlrn.vercel.app/sitemap.xml
