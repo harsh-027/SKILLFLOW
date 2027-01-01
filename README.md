@@ -1,14 +1,10 @@
 # Hungrlrn
 
 <p align="center">
-  <img src="frontend/public/hungrlrn-github-banner.svg" alt="Hungrlrn — Learn Together. Grow Together." width="1200" />
+  <img src="frontend/public/assets/hs.png" alt="Hungrlrn landing page preview" width="1200" />
 </p>
 
-<p align="center"><strong>Learn Together. Grow Together.</strong></p>
-
-<p align="center">
-  A full-stack skill exchange platform where people discover learning partners, share knowledge, and build focused learning plans together.
-</p>
+<p align="center"><strong>SKILLFLOW --&gt; HUNGRLRN</strong></p>
 
 <p align="center">
   <a href="https://hungrlrn.vercel.app">Live website</a> ·
