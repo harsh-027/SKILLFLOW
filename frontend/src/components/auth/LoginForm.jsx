@@ -50,7 +50,7 @@ export default function LoginForm({ onSuccess, onRegister, titleId }) {
 
   return (
     <>
-      <h2 id={titleId} className="auth-title">Log in to SkillFlow</h2>
+      <h2 id={titleId} className="auth-title">Log in to Hungrlrn</h2>
 
       <form onSubmit={handleSubmit} className="auth-form">
         <div className="auth-field-group">

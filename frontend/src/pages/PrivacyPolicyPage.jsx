@@ -14,22 +14,22 @@ const serviceItems = [
   {
     icon: Database,
     title: "MongoDB and GridFS",
-    text: "SkillFlow stores account data, posts, messages, and uploaded images in MongoDB. Images are stored using GridFS.",
+    text: "Hungrlrn stores account data, posts, messages, and uploaded images in MongoDB. Images are stored using GridFS.",
   },
   {
     icon: Sparkles,
     title: "Groq API",
-    text: "AI prompts may be sent to Groq so SkillFlow can generate skill recommendations and study planners.",
+    text: "AI prompts may be sent to Groq so Hungrlrn can generate skill recommendations and study planners.",
   },
   {
     icon: Mail,
     title: "Resend",
-    text: "SkillFlow uses Resend to send password reset emails and basic notifications.",
+    text: "Hungrlrn uses Resend to send password reset emails and basic notifications.",
   },
   {
     icon: ShieldCheck,
     title: "JWT Authentication",
-    text: "SkillFlow uses a JWT access token to authenticate requests after login.",
+    text: "Hungrlrn uses a JWT access token to authenticate requests after login.",
   },
 ];
 
@@ -42,10 +42,10 @@ function PrivacyPolicyPage() {
       </Link>
       <div className="legal-shell">
         <div className="legal-hero">
-          <span className="legal-eyebrow">SkillFlow college project</span>
+          <span className="legal-eyebrow">Hungrlrn college project</span>
           <h1>Privacy Policy</h1>
           <p>
-            This page explains what information SkillFlow uses and why. SkillFlow is a
+            This page explains what information Hungrlrn uses and why. Hungrlrn is a
             student project made for learning and demonstration, not a real legal company.
           </p>
           <span className="legal-updated">Last updated: June 8, 2026</span>
@@ -56,7 +56,7 @@ function PrivacyPolicyPage() {
             <section className="legal-section">
               <h2>Information We Use</h2>
               <p>
-                SkillFlow uses only the information needed to run the project features.
+                Hungrlrn uses only the information needed to run the project features.
               </p>
               <ul className="legal-list">
                 {collectedItems.map((item) => (
@@ -78,7 +78,7 @@ function PrivacyPolicyPage() {
               <h2>Passwords and Login</h2>
               <p>
                 Passwords are securely stored in hashed form and are used only for
-                authentication. SkillFlow also uses a JWT access token to authorize
+                authentication. Hungrlrn also uses a JWT access token to authorize
                 requests while you are logged in.
               </p>
             </section>
@@ -95,7 +95,7 @@ function PrivacyPolicyPage() {
             <section className="legal-section">
               <h2>AI Features</h2>
               <p>
-                SkillFlow uses the Groq API for AI features. When you enter prompts for
+                Hungrlrn uses the Groq API for AI features. When you enter prompts for
                 skill recommendations or study planner generation, that text may be
                 processed through Groq to create a response.
               </p>
@@ -107,7 +107,7 @@ function PrivacyPolicyPage() {
             <section className="legal-section">
               <h2>Emails</h2>
               <p>
-                SkillFlow uses Resend to send password reset emails and notifications.
+                Hungrlrn uses Resend to send password reset emails and notifications.
                 Your email address is used for these service-related emails.
               </p>
             </section>
@@ -115,7 +115,7 @@ function PrivacyPolicyPage() {
             <section className="legal-section">
               <h2>Contact</h2>
               <p>
-                If you have questions about this Privacy Policy, contact the SkillFlow
+            If you have questions about this Privacy Policy, contact the Hungrlrn
                 project owner or developer.
               </p>
             </section>

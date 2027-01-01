@@ -9,20 +9,20 @@ const baseHtmlPath = path.join(distDirectory, "index.html");
 const pages = [
   {
     output: "index.html",
-    title: "SkillFlow | Smart Skill Exchange & AI Learning",
+    title: "Hungrlrn | Smart Skill Exchange & AI Learning",
     description:
-      "SkillFlow helps people exchange skills, connect with learning partners, and build AI-powered study plans together.",
+      "Hungrlrn helps people exchange skills, connect with learning partners, and build AI-powered study plans together.",
     openGraphDescription:
-      "Exchange skills, find learning partners, and build AI-powered study plans with SkillFlow.",
+      "Exchange skills, find learning partners, and build AI-powered study plans with Hungrlrn.",
     canonical: "https://skillflow-lime.vercel.app/",
     content: `
       <main>
         <h1>Learn. Share. Grow. with each other.</h1>
-        <p>SkillFlow helps people exchange skills, connect with learning partners, and grow with a community of curious minds.</p>
+        <p>Hungrlrn helps people exchange skills, connect with learning partners, and grow with a community of curious minds.</p>
 
-        <section aria-labelledby="what-is-skillflow">
-          <h2 id="what-is-skillflow">What is SkillFlow?</h2>
-          <p>SkillFlow is a peer-to-peer skill exchange platform where people can share what they know, discover learning partners, and learn through knowledge exchange.</p>
+        <section aria-labelledby="what-is-hungrlrn">
+          <h2 id="what-is-hungrlrn">What is Hungrlrn?</h2>
+          <p>Hungrlrn is a peer-to-peer skill exchange platform where people can share what they know, discover learning partners, and learn through knowledge exchange.</p>
         </section>
 
         <section aria-labelledby="skill-exchange">
@@ -30,9 +30,9 @@ const pages = [
           <p>Skill exchange means learning directly from people who know the skills you want to build and sharing your own knowledge in return. You might know design while another learner knows Python.</p>
         </section>
 
-        <section aria-labelledby="who-is-skillflow-for">
-          <h2 id="who-is-skillflow-for">Who is SkillFlow for?</h2>
-          <p>SkillFlow is for students, skill enthusiasts, self-learners, knowledge sharers, and study partners who want to learn with other people.</p>
+        <section aria-labelledby="who-is-hungrlrn-for">
+          <h2 id="who-is-hungrlrn-for">Who is Hungrlrn for?</h2>
+          <p>Hungrlrn is for students, skill enthusiasts, self-learners, knowledge sharers, and study partners who want to learn with other people.</p>
         </section>
 
         <section aria-labelledby="how-skill-exchange-works">
@@ -51,7 +51,7 @@ const pages = [
 
         <section aria-labelledby="ai-and-study-planner">
           <h2 id="ai-and-study-planner">AI and Study Planner</h2>
-          <p>SkillFlow includes dedicated AI and Study Planner areas to support learning goals and organize study planning alongside the peer-learning journey.</p>
+          <p>Hungrlrn includes dedicated AI and Study Planner areas to support learning goals and organize study planning alongside the peer-learning journey.</p>
         </section>
 
         <section aria-labelledby="community-and-messaging">
@@ -66,15 +66,15 @@ const pages = [
 
         <section id="faqs" aria-labelledby="frequently-asked-questions">
           <h2 id="frequently-asked-questions">Frequently asked questions</h2>
-          <details><summary>How do I start on SkillFlow?</summary><p>Create an account, set up your profile, add skills you can offer, and list what you want to learn.</p></details>
+          <details><summary>How do I start on Hungrlrn?</summary><p>Create an account, set up your profile, add skills you can offer, and list what you want to learn.</p></details>
           <details><summary>Do I need to add skills right away?</summary><p>No. You can join first, then update your offered and wanted skills from your profile.</p></details>
           <details><summary>What skills can I list?</summary><p>List practical skills you can teach or want to learn, from coding and design to communication, tools, and creative work.</p></details>
-          <details><summary>How does SkillFlow match people?</summary><p>SkillFlow helps people discover others through profiles, posts, listed skills, and swap requests.</p></details>
+          <details><summary>How does Hungrlrn match people?</summary><p>Hungrlrn helps people discover others through profiles, posts, listed skills, and swap requests.</p></details>
           <details><summary>Can I share posts with the community?</summary><p>Yes. Use the community area to post updates, ask questions, and find people with similar learning goals.</p></details>
           <details><summary>How do swap requests work?</summary><p>Send a request to someone whose skills fit your goal. They can accept, reject, or continue the conversation.</p></details>
-          <details><summary>Do swaps cost money?</summary><p>SkillFlow is built around peer learning exchanges, so the value comes from trading knowledge and time.</p></details>
+          <details><summary>Do swaps cost money?</summary><p>Hungrlrn is built around peer learning exchanges, so the value comes from trading knowledge and time.</p></details>
           <details><summary>How do I report an issue?</summary><p>Use the report button on the site and include what happened so the team can review it.</p></details>
-          <details><summary>What if I forget my password?</summary><p>Use the forgot password page from login to request a reset link for your SkillFlow account.</p></details>
+          <details><summary>What if I forget my password?</summary><p>Use the forgot password page from login to request a reset link for your Hungrlrn account.</p></details>
         </section>
       </main>
     `,
@@ -84,7 +84,7 @@ const pages = [
         {
           "@type": "Organization",
           "@id": "https://skillflow-lime.vercel.app/#organization",
-          name: "SkillFlow",
+          name: "Hungrlrn",
           url: "https://skillflow-lime.vercel.app/",
           logo: "https://skillflow-lime.vercel.app/logo.svg",
           sameAs: ["https://github.com/harsh-027/SKILLFLOW"],
@@ -92,14 +92,14 @@ const pages = [
         {
           "@type": "WebSite",
           "@id": "https://skillflow-lime.vercel.app/#website",
-          name: "SkillFlow",
+          name: "Hungrlrn",
           url: "https://skillflow-lime.vercel.app/",
           publisher: { "@id": "https://skillflow-lime.vercel.app/#organization" },
         },
         {
           "@type": "SoftwareApplication",
           "@id": "https://skillflow-lime.vercel.app/#software",
-          name: "SkillFlow",
+          name: "Hungrlrn",
           url: "https://skillflow-lime.vercel.app/",
           description:
             "A web platform for peer-to-peer skill exchange, learning partners, community discussions, and AI-powered study planning.",
@@ -112,31 +112,31 @@ const pages = [
   },
   {
     output: "privacy/index.html",
-    title: "Privacy Policy | SkillFlow",
+    title: "Privacy Policy | Hungrlrn",
     description:
-      "Read the SkillFlow Privacy Policy to learn what information the platform uses and how it supports accounts, content, messaging, and AI features.",
+      "Read the Hungrlrn Privacy Policy to learn what information the platform uses and how it supports accounts, content, messaging, and AI features.",
     openGraphDescription:
-      "Learn how SkillFlow uses information to support accounts, content, messaging, and AI features.",
+      "Learn how Hungrlrn uses information to support accounts, content, messaging, and AI features.",
     canonical: "https://skillflow-lime.vercel.app/privacy",
     content: `
       <main>
         <h1>Privacy Policy</h1>
-        <p>This page explains what information SkillFlow uses and why. SkillFlow is a student project made for learning and demonstration.</p>
+        <p>This page explains what information Hungrlrn uses and why. Hungrlrn is a student project made for learning and demonstration.</p>
       </main>
     `,
   },
   {
     output: "terms/index.html",
-    title: "Terms & Conditions | SkillFlow",
+    title: "Terms & Conditions | Hungrlrn",
     description:
-      "Review the SkillFlow Terms & Conditions for account use, user content, community conduct, AI features, and project updates.",
+      "Review the Hungrlrn Terms & Conditions for account use, user content, community conduct, AI features, and project updates.",
     openGraphDescription:
-      "Review the rules for accounts, content, community conduct, AI features, and project updates on SkillFlow.",
+      "Review the rules for accounts, content, community conduct, AI features, and project updates on Hungrlrn.",
     canonical: "https://skillflow-lime.vercel.app/terms",
     content: `
       <main>
         <h1>Terms &amp; Conditions</h1>
-        <p>These simple terms explain how SkillFlow should be used. SkillFlow is a student project made for learning and demonstration.</p>
+        <p>These simple terms explain how Hungrlrn should be used. Hungrlrn is a student project made for learning and demonstration.</p>
       </main>
     `,
   },
@@ -202,12 +202,12 @@ function buildPage(baseHtml, page) {
   html = setMeta(html, "name", "description", page.description);
   html = setMeta(html, "name", "robots", "index, follow");
   html = setMeta(html, "property", "og:type", "website");
-  html = setMeta(html, "property", "og:site_name", "SkillFlow");
+  html = setMeta(html, "property", "og:site_name", "Hungrlrn");
   html = setMeta(html, "property", "og:url", page.canonical);
   html = setMeta(html, "property", "og:title", page.title);
   html = setMeta(html, "property", "og:description", page.openGraphDescription);
   html = setMeta(html, "property", "og:image", "https://skillflow-lime.vercel.app/og-image.svg");
-  html = setMeta(html, "property", "og:image:alt", "SkillFlow smart skill exchange platform");
+  html = setMeta(html, "property", "og:image:alt", "Hungrlrn smart skill exchange platform");
   html = setMeta(html, "name", "twitter:card", "summary_large_image");
   html = setMeta(html, "name", "twitter:title", page.title);
   html = setMeta(html, "name", "twitter:description", page.openGraphDescription);
@@ -221,20 +221,20 @@ function buildPage(baseHtml, page) {
 
 const baseHtml = await readFile(baseHtmlPath, "utf8");
 
-let clientShellHtml = setTitle(baseHtml, "SkillFlow");
+let clientShellHtml = setTitle(baseHtml, "Hungrlrn");
 clientShellHtml = setMeta(
   clientShellHtml,
   "name",
   "description",
-  "SkillFlow application area. Sign in to access your workspace."
+  "Hungrlrn application area. Sign in to access your workspace."
 );
 clientShellHtml = setMeta(clientShellHtml, "name", "robots", "noindex, nofollow");
-clientShellHtml = setMeta(clientShellHtml, "property", "og:title", "SkillFlow");
+clientShellHtml = setMeta(clientShellHtml, "property", "og:title", "Hungrlrn");
 clientShellHtml = setMeta(
   clientShellHtml,
   "property",
   "og:description",
-  "SkillFlow application area. Sign in to access your workspace."
+  "Hungrlrn application area. Sign in to access your workspace."
 );
 clientShellHtml = removeCanonical(clientShellHtml);
 await writeFile(path.join(distDirectory, "app-shell.html"), clientShellHtml, "utf8");

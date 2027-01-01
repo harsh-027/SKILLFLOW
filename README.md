@@ -1,6 +1,8 @@
-# SkillFlow
+# Hungrlrn
 
-SkillFlow is a full-stack skill-sharing and growth platform built for learners, builders, and collaborators. It combines community posting, profile-based skill discovery, swap requests, direct messaging, and dashboard-driven growth in one workspace.
+Hungrlrn — A MERN-Based Smart Skill Exchange Platform with AI-Powered Learning Path Generator.
+
+Hungrlrn is a full-stack skill-sharing and growth platform built for learners, builders, and collaborators. It combines community posting, profile-based skill discovery, swap requests, direct messaging, and dashboard-driven growth in one workspace.
 
 This README intentionally leaves out sensitive local configuration, private keys, and any secret setup details.
 
@@ -40,7 +42,7 @@ This README intentionally leaves out sensitive local configuration, private keys
 ## Project Structure
 
 ```text
-skillflow/
+hungrlrn/
 |-- frontend/           # Frontend app and Vite configuration
 |   |-- src/            # Main Vite frontend app
 |   |-- app/            # Additional app-layer UI files
@@ -161,8 +163,8 @@ You can also run backend scripts directly inside `backend/` with `npm run dev` a
 
 - The frontend API client defaults to `http://localhost:5000/api/v1` through `VITE_API_BASE_URL`.
 - Profile pictures and profile banners are stored as Cloudinary URLs in the user record; image files are not stored in MongoDB.
-- The selected theme is stored locally under `skillflow-theme` and is shared between the regular and admin interfaces.
+- The selected theme is stored locally under `skillflow-theme` for backwards compatibility and is shared between the regular and admin interfaces.
 - Legal pages are available at `/terms` and `/privacy`.
-- Some package names in the repo still use older `skillswap` naming, but the product UI is branded as SkillFlow.
+- Existing deployment URLs and the GitHub remote are intentionally preserved; only product-facing branding and safe package metadata are renamed.
 # NOTICE: The Community page is temporarily disabled.
 

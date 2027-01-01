@@ -1,7 +1,7 @@
 {
-  "name": "skillswap-server",
+  "name": "hungrlrn-server",
   "version": "1.0.0",
-  "description": "Backend API for SkillSwap",
+  "description": "Backend API for Hungrlrn",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

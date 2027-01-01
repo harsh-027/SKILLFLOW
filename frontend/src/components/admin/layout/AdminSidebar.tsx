@@ -83,7 +83,7 @@ export default function AdminSidebar({
 
             {!collapsed && (
               <div className="leading-tight">
-                <p className="text-lg font-bold text-black">SkillFlow</p>
+                <p className="text-lg font-bold text-black">Hungrlrn</p>
                 <p className="text-xs text-gray-600">Admin Panel</p>
               </div>
             )}

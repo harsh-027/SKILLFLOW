@@ -19,28 +19,28 @@ type Snapshot = {
 
 const PUBLIC_METADATA: Record<string, SeoMetadata> = {
   "/": {
-    title: "SkillFlow | Smart Skill Exchange & AI Learning",
+    title: "Hungrlrn | Smart Skill Exchange & AI Learning",
     description:
-      "SkillFlow helps people exchange skills, connect with learning partners, and build AI-powered study plans together.",
+      "Hungrlrn helps people exchange skills, connect with learning partners, and build AI-powered study plans together.",
     robots: "index, follow",
   },
   "/privacy": {
-    title: "Privacy Policy | SkillFlow",
+    title: "Privacy Policy | Hungrlrn",
     description:
-      "Read the SkillFlow Privacy Policy to learn what information the platform uses and how it supports accounts, content, messaging, and AI features.",
+      "Read the Hungrlrn Privacy Policy to learn what information the platform uses and how it supports accounts, content, messaging, and AI features.",
     robots: "index, follow",
   },
   "/terms": {
-    title: "Terms & Conditions | SkillFlow",
+    title: "Terms & Conditions | Hungrlrn",
     description:
-      "Review the SkillFlow Terms & Conditions for account use, user content, community conduct, AI features, and project updates.",
+      "Review the Hungrlrn Terms & Conditions for account use, user content, community conduct, AI features, and project updates.",
     robots: "index, follow",
   },
 };
 
 const FALLBACK_METADATA: SeoMetadata = {
-  title: "SkillFlow",
-  description: "SkillFlow is a smart skill exchange and AI learning platform.",
+  title: "Hungrlrn",
+  description: "Hungrlrn is a smart skill exchange and AI learning platform.",
   robots: "noindex, nofollow",
 };
 
@@ -144,12 +144,12 @@ export default function SeoManager() {
     upsertMeta("name", "description", metadata.description, snapshots);
     upsertMeta("name", "robots", metadata.robots, snapshots);
     upsertMeta("property", "og:type", "website", snapshots);
-    upsertMeta("property", "og:site_name", "SkillFlow", snapshots);
+    upsertMeta("property", "og:site_name", "Hungrlrn", snapshots);
     upsertMeta("property", "og:url", canonicalUrl, snapshots);
     upsertMeta("property", "og:title", metadata.title, snapshots);
     upsertMeta("property", "og:description", metadata.description, snapshots);
     upsertMeta("property", "og:image", SEO_IMAGE, snapshots);
-    upsertMeta("property", "og:image:alt", "SkillFlow smart skill exchange platform", snapshots);
+    upsertMeta("property", "og:image:alt", "Hungrlrn smart skill exchange platform", snapshots);
     upsertMeta("name", "twitter:card", "summary_large_image", snapshots);
     upsertMeta("name", "twitter:title", metadata.title, snapshots);
     upsertMeta("name", "twitter:description", metadata.description, snapshots);

@@ -60,7 +60,7 @@ export default function SiteNavbar() {
     return (
       <header className="app-header skillflow-topbar">
         <div className="skillflow-topbar-inner">
-          <Link to="/" className="topbar-brand"><img src="/logo.svg" alt="" />SkillFlow</Link>
+          <Link to="/" className="topbar-brand"><img src="/logo.svg" alt="" />Hungrlrn</Link>
           <div className="header-search">
             <Search size={16} color="var(--text-muted)" />
             <input type="search" placeholder="Search people, skills, and momentum" />
@@ -77,7 +77,7 @@ export default function SiteNavbar() {
             })}
           </nav>
           <div className="topbar-profile-actions">
-            <a href="https://github.com/harsh-027/SKILLFLOW" target="_blank" rel="noreferrer" className="btn-ghost topbar-theme-toggle" aria-label="SkillFlow on GitHub" title="SkillFlow on GitHub"><Github size={16} /></a>
+            <a href="https://github.com/harsh-027/SKILLFLOW" target="_blank" rel="noreferrer" className="btn-ghost topbar-theme-toggle" aria-label="Hungrlrn on GitHub" title="Hungrlrn on GitHub"><Github size={16} /></a>
             <button type="button" onClick={toggleTheme} className="btn-ghost topbar-theme-toggle" aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"} title={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}>
               {theme === "dark" ? <Sun size={16} /> : <Moon size={16} />}
             </button>
@@ -101,13 +101,13 @@ export default function SiteNavbar() {
     <header className="landing-navbar">
       <Link to="/" className="landing-brand">
         <span className="landing-brand-copy">
-          <span className="landing-brand-name">SkillFlow</span>
+          <span className="landing-brand-name">Hungrlrn</span>
           <span className="landing-brand-sub">Focused learning, steady growth</span>
         </span>
       </Link>
 
       <div className="landing-navbar-actions">
-        <a href="https://github.com/harsh-027/SKILLFLOW" target="_blank" rel="noreferrer" className="btn-ghost" aria-label="SkillFlow on GitHub" title="SkillFlow on GitHub"><Github size={18} /></a>
+        <a href="https://github.com/harsh-027/SKILLFLOW" target="_blank" rel="noreferrer" className="btn-ghost" aria-label="Hungrlrn on GitHub" title="Hungrlrn on GitHub"><Github size={18} /></a>
         {!isAuthPage && links.length > 0 ? (
           <div className="landing-nav-links hidden md:flex">
             {links.map((link) => {

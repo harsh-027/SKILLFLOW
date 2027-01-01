@@ -52,7 +52,7 @@ export default function RegisterForm({ onSuccess, onLogin, titleId }) {
 
   return (
     <>
-      <h2 id={titleId} className="auth-title">Create your SkillFlow account</h2>
+      <h2 id={titleId} className="auth-title">Create your Hungrlrn account</h2>
       <p className="auth-sub">Launch your profile, list what you know, and start learning with intention.</p>
       <form onSubmit={handleSubmit} className="auth-form">
         <div className="auth-field-grid">

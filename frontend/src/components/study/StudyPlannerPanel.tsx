@@ -264,7 +264,7 @@ export default function StudyPlannerPanel({
       <section className="study-hero">
         <div className="study-hero-copy">
           <span className="learning-badge"><CalendarDays size={14} /> Study Planner</span>
-          <h1>Plan focused study sessions without losing the SkillFlow feel.</h1>
+          <h1>Plan focused study sessions without losing the Hungrlrn feel.</h1>
           <p>Track tasks, sessions, hours, streaks, and progress from one polished productivity workspace.</p>
         </div>
         <div className="study-hero-actions">

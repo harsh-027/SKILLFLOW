@@ -29,7 +29,7 @@ export function FaqsSection() {
 	return (
 		<section className="faq-section">
 			<div className="faq-intro">
-				<span className="faq-kicker">FAQ · SkillFlow</span>
+				<span className="faq-kicker">FAQ · Hungrlrn</span>
 				<h2>Common Questions</h2>
 			</div>
 			<div className="faq-layout">
@@ -74,7 +74,7 @@ const faqs = [
 	{
 		id: 1,
 		category: "getting-started",
-		title: "How do I start on SkillFlow?",
+		title: "How do I start on Hungrlrn?",
 		content: "Create an account, set up your profile, add skills you can offer, and list what you want to learn.",
 	},
 	{
@@ -92,8 +92,8 @@ const faqs = [
 	{
 		id: 4,
 		category: "features",
-		title: "How does SkillFlow match people?",
-		content: "SkillFlow helps people discover others through profiles, posts, listed skills, and swap requests.",
+		title: "How does Hungrlrn match people?",
+		content: "Hungrlrn helps people discover others through profiles, posts, listed skills, and swap requests.",
 	},
 	{
 		id: 5,
@@ -111,7 +111,7 @@ const faqs = [
 		id: 7,
 		category: "swaps",
 		title: "Do swaps cost money?",
-		content: "SkillFlow is built around peer learning exchanges, so the value comes from trading knowledge and time.",
+		content: "Hungrlrn is built around peer learning exchanges, so the value comes from trading knowledge and time.",
 	},
 	{
 		id: 8,
@@ -123,6 +123,6 @@ const faqs = [
 		id: 9,
 		category: "support",
 		title: "What if I forget my password?",
-		content: "Use the forgot password page from login to request a reset link for your SkillFlow account.",
+		content: "Use the forgot password page from login to request a reset link for your Hungrlrn account.",
 	},
 ];

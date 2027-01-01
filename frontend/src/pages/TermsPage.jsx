@@ -10,7 +10,7 @@ const ruleItems = [
   {
     icon: FileText,
     title: "You Own Your Content",
-    text: "You are responsible for the posts, messages, images, and AI prompts you add to SkillFlow.",
+    text: "You are responsible for the posts, messages, images, and AI prompts you add to Hungrlrn.",
   },
   {
     icon: Ban,
@@ -20,7 +20,7 @@ const ruleItems = [
   {
     icon: RefreshCw,
     title: "Project Changes",
-    text: "SkillFlow may be updated, changed, or modified during development.",
+    text: "Hungrlrn may be updated, changed, or modified during development.",
   },
 ];
 
@@ -33,10 +33,10 @@ function TermsPage() {
       </Link>
       <div className="legal-shell">
         <div className="legal-hero">
-          <span className="legal-eyebrow">SkillFlow college project</span>
+          <span className="legal-eyebrow">Hungrlrn college project</span>
           <h1>Terms & Conditions</h1>
           <p>
-            These simple terms explain how SkillFlow should be used. SkillFlow is a BCA
+            These simple terms explain how Hungrlrn should be used. Hungrlrn is a BCA
             final-year student project made for learning and demonstration.
           </p>
           <span className="legal-updated">Last updated: June 8, 2026</span>
@@ -45,9 +45,9 @@ function TermsPage() {
         <div className="legal-layout">
           <article className="legal-content-card">
             <section className="legal-section">
-              <h2>Using SkillFlow</h2>
+              <h2>Using Hungrlrn</h2>
               <p>
-                You can use SkillFlow to create an account, make posts and messages,
+                You can use Hungrlrn to create an account, make posts and messages,
                 upload images, and use AI features for skill
                 recommendations and study planners.
               </p>
@@ -65,7 +65,7 @@ function TermsPage() {
               <h2>Your Content</h2>
               <p>
                 You are responsible for the posts, messages, images, and prompts you add
-                to SkillFlow.
+              to Hungrlrn.
               </p>
               <p>
                 Do not upload or share abusive, harmful, illegal, private, or
@@ -85,7 +85,7 @@ function TermsPage() {
             <section className="legal-section">
               <h2>Misuse</h2>
               <p>
-                Accounts may be restricted or removed if a user misuses SkillFlow,
+                Accounts may be restricted or removed if a user misuses Hungrlrn,
                 uploads harmful content, or disrupts the project.
               </p>
             </section>
@@ -93,7 +93,7 @@ function TermsPage() {
             <section className="legal-section">
               <h2>Project Updates</h2>
               <p>
-                SkillFlow may be updated, changed, or modified during development. Some
+                Hungrlrn may be updated, changed, or modified during development. Some
                 features may change, break, or be removed as the project improves.
               </p>
             </section>
@@ -102,7 +102,7 @@ function TermsPage() {
               <h2>Contact</h2>
               <p>
                 If you have questions about these Terms & Conditions, contact the
-                SkillFlow project owner or developer.
+                Hungrlrn project owner or developer.
               </p>
             </section>
           </article>

@@ -15,9 +15,9 @@ type FooterLinkItem = {
 
 const footerGroups: { title: string; links: FooterLinkItem[] }[] = [
   {
-    title: "About SkillFlow",
+    title: "About Hungrlrn",
     links: [
-      { label: "About SkillFlow", to: "#top", anchor: true },
+      { label: "About Hungrlrn", to: "#top", anchor: true },
       { label: "FEED", to: "/feed", requiresAuth: true },
       { label: "Discussions", to: "/feed", requiresAuth: true },
       { label: "Reviews", to: "/users", requiresAuth: true },
@@ -89,7 +89,7 @@ function LandingFooter({ onOpenLogin }: { onOpenLogin?: () => void }) {
           <div className="landing-footer-brand-block">
             <Link to="/" className="resend-footer-logo">
               <SkillFlowMark className="landing-brand-mark" />
-              <span>SkillFlow</span>
+              <span>Hungrlrn</span>
             </Link>
             <h2>Share what you know.<br />Learn something new.</h2>
           </div>
@@ -134,7 +134,7 @@ function LandingFooter({ onOpenLogin }: { onOpenLogin?: () => void }) {
         <div className="landing-footer-spacer" aria-hidden="true" />
 
         <div className="resend-footer-meta">
-          <span>© 2026 SkillFlow</span>
+          <span>© 2026 Hungrlrn</span>
           <div className="landing-footer-meta-links">
             <div className="landing-review-float" aria-label="Report an issue">
               <button type="button" onClick={openIssueModal}>Report an issue</button>

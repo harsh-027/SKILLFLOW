@@ -119,9 +119,9 @@ function LandingPage() {
     <div id="top" className="skillflow-landing">
       <header className="landing-navigation">
         <div className="landing-navigation-inner">
-          <Link to="/" className="landing-brand" aria-label="SkillFlow home">
+          <Link to="/" className="landing-brand" aria-label="Hungrlrn home">
             <SkillFlowMark className="landing-brand-mark" />
-            <span>SkillFlow</span>
+            <span>Hungrlrn</span>
           </Link>
 
           <nav
@@ -140,8 +140,8 @@ function LandingPage() {
               target="_blank"
               rel="noreferrer"
               className="landing-github-link"
-              aria-label="SkillFlow on GitHub"
-              title="SkillFlow on GitHub"
+              aria-label="Hungrlrn on GitHub"
+              title="Hungrlrn on GitHub"
             >
               <Github size={20} />
             </a>
@@ -197,7 +197,7 @@ function LandingPage() {
               Discover learning partners, exchange skills, and grow with a community of curious minds.
             </p>
             <button type="button" className="landing-primary-button" onClick={openPrimary}>
-              Join SkillFlow
+            Join Hungrlrn
             </button>
           </div>
 
@@ -235,7 +235,7 @@ function LandingPage() {
 
         <section className="landing-solutions" aria-labelledby="solutions-title">
           <div className="landing-section-heading">
-            <span className="landing-section-pill">Why SkillFlow</span>
+            <span className="landing-section-pill">Why Hungrlrn</span>
             <h2 id="solutions-title">Your next skill starts<br />with a connection</h2>
           </div>
 
@@ -251,7 +251,7 @@ function LandingPage() {
           <div className="landing-product-frame">
             <div className="landing-product-window">
               <div className="landing-product-topbar">
-                <strong>SkillFlow</strong>
+                <strong>Hungrlrn</strong>
                 <span>Product preview · Explore your learning community</span>
               </div>
               <div className="landing-product-body">
@@ -311,7 +311,7 @@ function LandingPage() {
             <article className="landing-feature-card landing-profile-feature">
               <div className="landing-feature-profile-preview">
                 <div className="landing-feature-profile-banner" />
-                <img src="/assets/I1.jpg" alt="Maya, SkillFlow learner" />
+                <img src="/assets/I1.jpg" alt="Maya, Hungrlrn learner" />
                 <h3>Maya</h3>
                 <p>Show what makes you, you.</p>
                 <div className="landing-profile-tags">
@@ -335,7 +335,7 @@ function LandingPage() {
                 <div className="landing-preview-tags"><span>Study Planner</span><span>AI</span></div>
                 <h4>Keep learning in view</h4>
                 <p>A dedicated place for study planning<br />alongside a dedicated AI area.</p>
-                <Link to="/study-planner">Part of your SkillFlow experience</Link>
+                <Link to="/study-planner">Part of your Hungrlrn experience</Link>
               </div>
               <h3>AI &amp; Study Planner</h3>
               <p>Explore dedicated AI and Study Planner areas<br />alongside your peer-learning journey.</p>
